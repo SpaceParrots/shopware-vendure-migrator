@@ -9,6 +9,8 @@ It reads the Shopware database directly, resolves the values Shopware would show
 
 Tested against Shopware 6.7.0.0 and 6.7.14.2 and Vendure 3.7.3.
 
+Built and maintained by [SpaceParrots](https://spaceparrots.de/en/vendure/vendure-vs-shopware).
+
 > **Status: experimental.** The tool is meant to be read and adapted, not run unchanged against a production shop. Migrate a copy of the shop into a fresh Vendure first, and read what it does not migrate.
 
 ## Why this tool

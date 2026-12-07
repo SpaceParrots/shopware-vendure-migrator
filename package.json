@@ -5,7 +5,7 @@
   "description": "Command-line tool that migrates the product catalogue, customers and orders of a Shopware 6.7 shop into Vendure 3.7 and verifies the result.",
   "license": "MIT",
   "author": "SpaceParrots",
-  "homepage": "https://github.com/SpaceParrots/shopware-vendure-migrator#readme",
+  "homepage": "https://spaceparrots.de/en/vendure/vendure-vs-shopware",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SpaceParrots/shopware-vendure-migrator.git"
